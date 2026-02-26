@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Truth Layer - 設定</title>
+  <style>
+    body { font-family: sans-serif; padding: 16px; max-width: 480px; }
+    h1 { font-size: 1.2rem; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input { width: 100%; padding: 6px; margin-top: 4px; box-sizing: border-box; }
+    button { margin-top: 16px; padding: 8px 16px; }
+    .note { font-size: 0.85rem; color: #666; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Truth Layer - 設定</h1>
+  <p>楽天APIのキーを設定します（拡張のサイドパネルで楽天検索に使用）。</p>
+  <label>RAKUTEN_APPLICATION_ID</label>
+  <input type="text" id="appId" placeholder="楽天デベロッパーで発行したアプリID">
+  <label>RAKUTEN_ACCESS_KEY</label>
+  <input type="password" id="accessKey" placeholder="アクセスキー">
+  <label>RAKUTEN_REFERER（許可されたWebサイトのURL）</label>
+  <input type="text" id="referer" placeholder="https://blackaru.github.io/">
+  <div class="note">楽天の「許可されたWebサイト」に登録したURLと一致させてください。</div>
+  <button id="save">保存</button>
+  <span id="status" style="margin-left:8px;"></span>
+  <script src="options.js"></script>
+</body>
+</html>
